@@ -1,0 +1,34 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Sensitive files
+terraform.tfvars
+instructions.md
+.env
+aws-credentials
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+crash.log
+
+# Screenshots
+*.png
+*.jpg
+baseline-cost.png
+optimized-cost.png

@@ -1,0 +1,23 @@
+# Copy this file to terraform.tfvars and update values
+
+aws_region          = "us-east-1"
+availability_zones  = ["us-east-1a", "us-east-1b"]
+environment         = "optimized"
+project_name        = "cloud-cost-optimization"
+vpc_cidr            = "10.0.0.0/16"
+
+# Optimized: SMALLER, RIGHT-SIZED configs
+ec2_instance_type   = "t3.micro"            # OPTIMIZED: Micro (50% cheaper than medium)
+ebs_volume_size     = 20                    # OPTIMIZED: 20GB (80% cheaper than 100GB)
+
+# Database
+rds_instance_class           = "db.t3.micro"
+rds_allocated_storage        = 20
+rds_backup_retention_days    = 7             # OPTIMIZED: 7 days (reduced from 30)
+rds_password                 = "Secure123!Optimized"  # CHANGE THIS TO A STRONG PASSWORD
+
+# Monitoring
+cloudwatch_log_retention_days = 7           # OPTIMIZED: 7 days (reduced from 30)
+
+# Networking
+enable_nat_gateway = false                  # OPTIMIZED: Disabled (saves $32/month)
